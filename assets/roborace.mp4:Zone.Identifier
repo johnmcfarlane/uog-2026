@@ -1,0 +1,4 @@
+[ZoneTransfer]
+ZoneId=3
+ReferrerUrl=https://clips.twitch.tv/
+HostUrl=https://production.assets.clips.twitchcdn.net/AT-cm%7C912031910.mp4?response-content-disposition=attachment%3B%20filename%3D%2220201029_FunAmazingWrenFrankerZ_source.mp4%22&sig=4b0f0c1c5d9489ac04703be6e33024ed47048292&token=%7B%22authorization%22%3A%7B%22forbidden%22%3Afalse%2C%22reason%22%3A%22%22%7D%2C%22clip_uri%22%3A%22https%3A%2F%2Fproduction.assets.clips.twitchcdn.net%2FAT-cm%257C912031910.mp4%22%2C%22clip_slug%22%3A%22FunAmazingWrenFrankerZ%22%2C%22device_id%22%3A%2216a0fa46e53241e19c1160152e0db16f%22%2C%22expires%22%3A1774604115%2C%22user_id%22%3A%22598754485%22%2C%22version%22%3A3%7D
