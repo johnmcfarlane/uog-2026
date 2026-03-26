@@ -35,6 +35,24 @@ This talk will look at the history and trajectory of software in the automotive 
 			<!-- Title page -->
 			<section data-transition="none">
 				<h1>Automotive C++</h1>
+				<h3>John McFarlane</h3>
+				<p><a href="https://johnmcfarlane.github.io/uog-2026/">johnmcfarlane.github.io/uog-2026</a></p>
+			</section>
+
+			<!-- Me -->
+			<section data-transition="none">
+				<h3>John McFarlane</h3>
+				<image src="assets/BBC_Micro.jpg" width="50%" />
+				<ul>
+					<li>Study: Middlesex (AI w. Psychology), Sussex (EASy)</li>
+					<li>Work: Creative Assembly, Lionhead, Surreal, Zoox, Amazon, JLR</li>
+					<li>Fun: WG21, MISRA C++, NSAI, Coder Dojo</li>
+				</ul>
+			</section>
+
+			<section data-transition="none">
+				<h1>Background</h1>
+				<p>Who doesn't love standards?</p>
 			</section>
 
 			<section data-transition="none">
@@ -109,10 +127,12 @@ This talk will look at the history and trajectory of software in the automotive 
 				</ul>
 			</section>
 
+			<!-- ISO 26262 -->
+			<!-- bullets -->
 			<section data-transition="none">
 				<h2>ISO 26262</h2>
 				<div class="wings">
-					<div class="pwitw">
+					<div>
 						<h3>road vehicles functional safety</h3>
 						<ul>
 							<li>2011 (revised 2018)</li>
@@ -122,15 +142,16 @@ This talk will look at the history and trajectory of software in the automotive 
 							<li>10 volumes (€1,710)</li>
 						</ul>
 					</div>
-					<div>
-						<image src="assets/ISO 26262.png"></image>
+					<div class="pwitw">
+						<image src="assets/ISO 26262.png" />
 					</div>
 				</div>
 			</section>
+			<!-- webpage -->
 			<section data-transition="none">
 				<h2>ISO 26262</h2>
 				<div class="wings">
-					<div>
+					<div class="pwitw">
 						<h3>road vehicles functional safety</h3>
 						<ul>
 							<li>2011 (revised 2018)</li>
@@ -140,12 +161,14 @@ This talk will look at the history and trajectory of software in the automotive 
 							<li>10 volumes (€1,710)</li>
 						</ul>
 					</div>
-					<div class="pwitw">
-						<image src="assets/ISO 26262.png"></image>
+					<div>
+						<image src="assets/ISO 26262.png" />
 					</div>
 				</div>
 			</section>
 
+			<!-- ISO 26262 Volume 6 -->
+			<!-- webpage -->
 			<section data-transition="none">
 				<h2>ISO 26262-6:2018</h2>
 				<div class="wings">
@@ -164,10 +187,11 @@ This talk will look at the history and trajectory of software in the automotive 
 						</ul>
 					</div>
 					<div>
-						<image src="assets/ISO 26262-6.png"></image>
+						<image src="assets/ISO 26262-6.png" />
 					</div>
 				</div>
 			</section>
+			<!-- bullets -->
 			<section data-transition="none">
 				<h2>ISO 26262-6:2018</h2>
 				<div class="wings">
@@ -186,7 +210,7 @@ This talk will look at the history and trajectory of software in the automotive 
 						</ul>
 					</div>
 					<div class="pwitw">
-						<image src="assets/ISO 26262-6.png"></image>
+						<image src="assets/ISO 26262-6.png" />
 					</div>
 				</div>
 			</section>
@@ -203,57 +227,56 @@ This talk will look at the history and trajectory of software in the automotive 
 								<li>Documentation</li>
 								<li>Code review</li>
 								<li>Testing</li>
+								<li>Coding standards</li>
 							</ul>
-							<li class="significant">Coding standards</li>
+							<li class="significant">Mentions MISRA C:2012</li>
 						</ul>
 					</div>
 					<div class="pwitw">
-						<image src="assets/ISO 26262-6.png"></image>
+						<image src="assets/ISO 26262-6.png" />
 					</div>
 				</div>
 			</section>
 
 			<section data-transition="none">
-				<h3>Automotive Coding Standards</h3>
-				<ul>
-					<li>ISO 26262-6 recommends a coding standard</li>
-					<li>MISRA C:2012 cited as an example</li>
-					<li>Only and always MISRA standards are used</li>
-					<li>For C++, MISRA C++:2008 is assumed</li>
-					<li>AUROSAR C++14 is an effort<br />to modernise MISRA C++:2008.</li>
-				</ul>
-			</section>
-
-			<section data-transition="none">
-				<h3>MISRA Standards</h3>
+				<h3>Some MISRA Standards</h3>
 				<table>
-					<tr>
-						<td>C</td>
-						<td>MISRA C</td>
-						<td>1998 .. 2025</td>
-					</tr>
-					<tr>
-						<td>C++03</td>
-						<td>MISRA C++</td>
-						<td>2008</td>
-					</tr>
-					<tr>
-						<td>C++14</td>
-						<td>AUTOSAR C++14<sup>*</sup></td>
-						<td>R17-03 .. R22-11</td>
-					</tr>
-					<tr>
-						<td>C++17</td>
-						<td>MISRA C++</td>
-						<td>2023</td>
-					</tr>
-					<tr>
-						<td>all</td>
-						<td>MISRA Compliance</td>
-						<td>2016, 2020</td>
-					</tr>
+					<thead>
+						<tr>
+							<th>Language</th>
+							<th>Standard</th>
+							<th>Revisions</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td>C</td>
+							<td>MISRA C</td>
+							<td>1998 .. 2025</td>
+						</tr>
+						<tr>
+							<td>C++03</td>
+							<td>MISRA C++</td>
+							<td>2008</td>
+						</tr>
+						<tr>
+							<td>C++14</td>
+							<td>AUTOSAR C++14<sup>*</sup></td>
+							<td>R17-03 .. R22-11</td>
+						</tr>
+						<tr>
+							<td>C++17</td>
+							<td>MISRA C++</td>
+							<td>2023</td>
+						</tr>
+						<tr>
+							<td>all</td>
+							<td>MISRA Compliance</td>
+							<td>2016, 2020</td>
+						</tr>
+					</tbody>
 				</table>
-				<p>(*)written by AUTOSAR, based off of MISRA C++:2008</p>
+				<p class="footnote">(*)written by AUTOSAR, based off of MISRA C++:2008</p>
 			</section>
 
 			<section data-transition="none">
@@ -316,8 +339,7 @@ print("Hello World")
     4 | print("Hello World")
       |      ^
 Compiler returned: 1</code></pre>
-						<p class="citation"><a
-								href="https://godbolt.org/z/qqfd3hTPT">https://godbolt.org/z/qqfd3hTPT</a>
+						<p class="footnote"><a href="https://godbolt.org/z/qqfd3hTPT">godbolt.org/z/qqfd3hTPT</a>
 						</p>
 					</div>
 			</section>
@@ -340,16 +362,16 @@ Compiler returned: 1</code></pre>
 					<pre><code class="text">ASM generation compiler returned: 0
 Execution build compiler returned: 0
 Program returned: 0</code></pre>
-					<p class="citation"><a href="https://godbolt.org/z/GEfr8xeMP">https://godbolt.org/z/GEfr8xeMP</a>
+					<p class="footnote"><a href="https://godbolt.org/z/GEfr8xeMP">godbolt.org/z/GEfr8xeMP</a>
 					</p>
 				</div>
 			</section>
 			<!-- 2.2 -->
 			<section data-transition="none">
 				<p>Well-Defined?</p>
-				<image src="assets/indeterminate.png"></image>
-				<p class="citation"><a
-						href="https://en.cppreference.com/w/cpp/language/default_initialization.html">https://en.cppreference.com/w/cpp/language/default_initialization.html</a>
+				<image src="assets/indeterminate.png" />
+				<p class="footnote"><a
+						href="https://en.cppreference.com/w/cpp/language/default_initialization.html">en.cppreference.com/w/cpp/language/default_initialization.html</a>
 				</p>
 			</section>
 			<!-- 2.3 -->
@@ -377,60 +399,46 @@ Compiler returned: 1</code></pre>
 			</section>
 			<!-- 2.4 -->
 			<section data-transition="none">
+				<p>Well-Defined?</p>
 				<pre class="fragment"><code class="C++">int main()
 {
     auto n;  // error: must have an initialiser
     return n;
 }</code></pre>
 				<div class="witw">
-					<p>Compiled without additional flags and run:</p>
-					<pre><code class="text">ASM generation compiler returned: 0
-Execution build compiler returned: 0
-Program returned: 0</code></pre>
-					<p class="citation"><a href="https://godbolt.org/z/GEfr8xeMP">https://godbolt.org/z/GEfr8xeMP</a>
+					<p>Compiled with
+						<code>-Wall -Werror</code>:
 					</p>
+					<pre><code class="text"><source>: In function 'int main()':
+<source>:4:12: error: 'n' is used uninitialized [-Werror=uninitialized]
+    4 |     return n;
+      |            ^
+<source>:3:9: note: 'n' was declared here
+    3 |     int n;
+      |         ^
+cc1plus: all warnings being treated as errors
+Compiler returned: 1</code></pre>
 				</div>
 			</section>
 			<!-- 2.5 -->
 			<section data-transition="none">
 				<p>AUTOSAR C++14:</p>
 				<div>
-					<image src="assets/auto.png" width="65%"></image>
+					<image src="assets/auto.png" width="65%" />
 				</div>
 			</section>
 
-			<!-- Example 3: Not C++ -->
-			<section data-transition="none"><img src="assets/quality-venn.svg"
-					alt="Venn diagram of quality, safety, and compliance" />
-			</section>
-			<section data-transition="none">
-				<pre class="fragment"><code class="C++">#!/usr/bin/env python3
-# -*- coding: utf-8 -*-
-
-print("Hello World")
-</code></pre>
-
-				<pre class="fragment"><code class="text"><source>:1:2: error: invalid preprocessing directive #!
-    1 | #!/usr/bin/env python3
-      |  ^
-<source>:2:3: error: invalid preprocessing directive #-
-    2 | # -*- coding: utf-8 -*-
-      |   ^
-<source>:4:6: error: expected constructor, destructor, or type conversion before '(' token
-    4 | print("Hello World")
-      |      ^
-Compiler returned: 1</code></pre>
-				<p class="citation"><a href="https://godbolt.org/z/qqfd3hTPT">https://godbolt.org/z/qqfd3hTPT</a></p>
-			</section>
-
 			<!-- Example 3 -->
+			<!-- 3.1 title -->
 			<section data-transition="none">
 				<h2>Example 3</h2>
 				<h1>Safe?</h1>
 			</section>
+			<!-- 3.2 Roborace video -->
 			<section data-transition="none"><img src="assets/quality-venn.svg"
 					alt="Venn diagram of quality, safety, and compliance" />
 			</section>
+			<!-- 3.3 Roborace video -->
 			<section data-transition="none">
 				<p>Safe?</p>
 				<div>
@@ -438,34 +446,236 @@ Compiler returned: 1</code></pre>
 				</div>
 				<p>Roborace</p>
 			</section>
+			<!-- 3.4 reddit -->
 			<section data-transition="none" data-background-image="assets/roborace.png" data-background-repeat="repeat">
 				<div style="color: rgba(0, 0, 0, 1);background-color: rgba(255, 255, 255, 0.25);">
 					<p>Safe?</p>
 					<div>
-						<image src="assets/roborace-quote.png" width="65%" style="opacity:0.8;"></image>
+						<image src="assets/roborace-quote.png" width="65%" style="opacity:0.8;" />
 					</div>
-					<p class="citation">https://www.reddit.com/r/formula1/comments/jk9jrg/comment/gai295l/</p>
+					<p class="footnote">www.reddit.com/r/formula1/comments/jk9jrg/comment/gai295l/</p>
 				</div>
 			</section>
+			<!-- 3.4 NaN example -->
 			<section data-transition="none">
-				<p>Safe?</p>
+				<p>Not a Number (NaN)</p>
+				<pre class="fragment"><code class="C++">constexpr std::array numbers{
+    1.0F, std::numeric_limits&lt;float>::quiet_NaN(),
+    3.0F, 4.0F
+};
+auto sum{0.0F};
+for (auto const number : numbers) {
+    print("{: 4} + {: 4} ", sum, number);
+    sum += number;
+    print("= {}\n", sum);
+}</code></pre>
+				<pre class="fragment"><code class="text">   0 +    1 = 1
+   1 +  nan = nan
+ nan +    3 = nan
+ nan +    4 = nan</code></pre>
+				<p class="footnote"><a href="https://godbolt.org/z/zzx5MMxnh">godbolt.org/z/zzx5MMxnh</a></p>
+			</section>
+			<!-- 3.5 Inf example -->
+			<section data-transition="none">
+				<p>Infinity</p>
 				<pre class="fragment"><code class="C++">constexpr std::array numbers{
     1.0F, 3.0e38F, 3.0e38F,
     -1.0F, -3.0e38F, -3.0e38F,
 };
 auto sum{0.0F};
 for (auto const number : numbers) {
-    std::print("{: 6} + {: 6} ", sum, number);
+    print("{: 6} + {: 6} ", sum, number);
     sum += number;
-    std::print("= {}\n", sum);
+    print("= {}\n", sum);
 }</code></pre>
 				<pre class="fragment"><code class="text">     0 +      1 = 1
      1 +  3e+38 = 3e+38
  3e+38 +  3e+38 = inf
-   inf +     -1 = inf
-   inf + -3e+38 = inf
-   inf + -3e+38 = inf</code></pre>
-				<p class="citation"><a href="https://godbolt.org/z/fxjdb89GG">https://godbolt.org/z/fxjdb89GG</a></p>
+ inf   +     -1 = inf
+ inf   + -3e+38 = inf
+ inf   + -3e+38 = inf</code></pre>
+				<p class="footnote"><a href="https://godbolt.org/z/sn756zEWa">godbolt.org/z/sn756zEWa</a></p>
+			</section>
+			<!-- ? -->
+			<section data-transition="none">
+				<h1>Solution ?</h1>
+			</section>
+
+			<!-- Documentation and Contracts -->
+			<section data-transition="none">
+				<h1>Documentation and Contracts</h1>
+			</section>
+			<!-- source -->
+			<section data-transition="none">
+				<p>Documentation and Contracts</p>
+				<img src="assets/vsomeip-source.png" width="75%"
+					alt="Snippet of source code from vsomeip::application header" />
+				<p class="footnote"><a
+						href="https://github.com/COVESA/vsomeip/blob/master/interface/vsomeip/application.hpp">github.com/COVESA/vsomeip/blob/master/interface/vsomeip/application.hpp</a>
+				</p>
+			</section>
+			<!-- docs -->
+			<section data-transition="none">
+				<p>Documentation and Contracts</p>
+				<img src="assets/vsomeip-doc.png" width="75%"
+					alt="Snippet of source code from vsomeip::application header" />
+				<p class="footnote"><a
+						href="https://gnana-ganesh-tw.github.io/vsomeip-docs/classvsomeip__v3_1_1application.html">gnana-ganesh-tw.github.io/vsomeip-docs/classvsomeip__v3_1_1application.html</a>
+				</p>
+			</section>
+			<!-- 3.6 Contracts -->
+			<section data-transition="none">
+				<p>Documentation and Contracts</p>
+				<pre style="font-size: 50%;"><code class="C++" data-trim data-line-numbers="4-17|1-3|3|7-9|8|16">/// \param numbers a sequence of numbers
+/// \return the sum of \ref numbers
+/// \pre \ref numbers are in the range [0, 100]
+auto accumulate(auto const& numbers)
+{
+    using element = decltype(*begin(numbers));
+    assert(std::all_of(begin(numbers), end(numbers), [](auto number) {
+        return number >= 0 && number <= 100;
+    }));
+    auto sum{element{}};
+    for (auto const number : numbers) {
+        print("{: 3} + {: 3} ", sum, number);
+        sum += number;
+        print("= {}\n", sum);
+    }
+    return sum;
+}</code></pre>
+				<p class="footnote"><a href="https://godbolt.org/z/65GnxTWK1">godbolt.org/z/65GnxTWK1</a></p>
+			</section>
+			<section data-transition="none">
+				<h3>Bugs vs Errors</h3>
+				<ul>
+					<li class="fragment">Bugs
+						<ul>
+							<li class="fragment">Occurs during development</li>
+							<li class="fragment">Impossible to predict</li>
+							<li class="fragment">Cannot be defended against at run-time</li>
+							<li class="fragment">Crash/Panic/Abort!</li>
+						</ul>
+					</li>
+					<li class="fragment">Errors
+						<ul>
+							<li class="fragment">Occurs at run-time</li>
+							<li class="fragment">Easier to predict</li>
+							<li class="fragment">Must be defended against</li>
+							<li class="fragment">Control and report</li>
+						</ul>
+					</li>
+				</ul>
+			</section>
+
+			<!-- Advanced Topics -->
+			<section data-transition="none">
+				<h1>Advanced Topics</h1>
+			</section>
+			<!-- Static Analysers -->
+			<section data-transition="none">
+				<h3>Static Analysers</h3>
+				<ul>
+					<li>Free (quality)
+						<ul>
+							<li class="fragment">Compiler warnings</li>
+							<li class="fragment">Clang-Tidy</li>
+							<li class="fragment">cppcheck</li>
+						</ul>
+					</li>
+					<li>Comercial (conformance)
+						<ul>
+							<li class="fragment">SonarSource</li>
+							<li class="fragment">Polyspace</li>
+							<li class="fragment">Klocwork</li>
+							<li class="fragment">LDRA</li>
+						</ul>
+					</li>
+				</ul>
+			</section>
+			<!-- Dynamic Analysers -->
+			<section data-transition="none">
+				<h3>Dynamic Analysers</h3>
+				<ul>
+					<li class="fragment">Free, check for bugs/quality
+						<ul>
+							<li class="fragment">Sanitizers
+								<ul>
+									<li class="fragment">ASan - Address Sanitizer</li>
+									<li class="fragment">UBSan - Undefined Behaviour Sanitizer</li>
+									<li class="fragment">TSan - Thread Sanitizer</li>
+									<li class="fragment">etc.</li>
+								</ul>
+							</li>
+							<li class="fragment">Valgrind</li>
+							<li class="fragment">Many other free and comercial tools</li>
+						</ul>
+					</li>
+				</ul>
+			</section>
+			<!-- Testing -->
+			<section data-transition="none">
+				<h3>Testing, Oh My!</h3>
+				<ul>
+					<li class="fragment">Automated testing
+						<ul>
+							<li class="fragment">Unit tests / TDD</li>
+							<li class="fragment">Integration tests</li>
+							<li class="fragment">Functional tests / BDD</li>
+						</ul>
+					</li>
+					<li class="fragment">Code coverage</li>
+					<li class="fragment">Fuzz Testing</li>
+					<li class="fragment">Mutation Testing</li>
+				</ul>
+			</section>
+
+			<!-- thoughts -->
+			<section data-transition="none">
+				<img src="assets/quality-venn.svg" alt="Venn diagram of quality, safety, and compliance" />
+			</section>
+			<section data-transition="none">
+				<img src="assets/XP-feedback.gif" alt="XP feedback loops" />
+				<p class="footnote"><a
+						href="https://en.wikipedia.org/wiki/Extreme_programming">en.wikipedia.org/wiki/Extreme_programming</a>
+				</p>
+			</section>
+			<section data-transition="none">
+				<img src="assets/v.jpg"
+					alt="Automotive V-Model diagram with additional arrows going from left to right" />
+				<p class="footnote"><a
+						href="https://www.linkedin.com/pulse/v-model-mbd-winning-combination-safety-critical-software-ganesh-kale/">linkedin.com/pulse/v-model-mbd-winning-combination-safety-critical-software-ganesh-kale</a>
+				</p>
+			</section>
+			<section data-transition="none">
+					<p>Rework Avoidance Theory</p>
+				<div class="fragment">
+					<img src="assets/rat.jpg" alt="Rework Avoidance Theory" width="30%" />
+				</div>
+				<div class="fragment">
+					<p>Many More Much Smaller Steps</p>
+					<img src="assets/mmmss.jpg" alt="Many Much More Smaller Steps" width="30%" />
+				</div>
+					<p class="footnote"><a
+							href="https://www.geepawhill.org/2021/09/29/many-more-much-smaller-steps-first-sketch/">geepawhill.org/2021/09/29/many-more-much-smaller-steps-first-sketch</a>
+					</p>
+			</section>
+
+			<!-- fin -->
+			<section data-transition="none" data-background-image="assets/cbs.jpg">
+				<h1>Thank You</h1>
+				<p><a href="https://johnmcfarlane.github.io/uog-2026/">johnmcfarlane.github.io/uog-2026</a></p>
+			</section>
+
+			<!-- CBS -->
+			<section data-transition="none" data-background-image="assets/cbs.jpg">
+				<p>Web search: <em>"cbs ennis gofundme"</em></p>
+				<image src="assets/cbs.png" width="65%" />
+			</section>
+
+			<!-- Questions -->
+			<section data-transition="none" data-background-image="assets/cbs.jpg">
+				<h1>Questions?</h1>
+				<p><a href="https://johnmcfarlane.github.io/uog-2026/">johnmcfarlane.github.io/uog-2026</a></p>
 			</section>
 
 		</div>
